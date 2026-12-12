@@ -1,5 +1,5 @@
 //profile.js - my profile card
-const firstname = "Ana";
+const firstName = "Ana";
 const city = "Kvareli";
 let age = 30;
 let completedLectures = 1;
@@ -9,14 +9,14 @@ let isEnrolled = true;
 completedLectures=completedLectures + 1;
 
 // card template literat
-const profilecard = `
-name: ${firstname}
+const profileCard = `
+name: ${firstName}
 city: ${city}
 age: ${age}
 completedLectures: ${completedLectures}
 activeStudent: ${isEnrolled}`;
 
-console.log (profilecard);
-console.log(typeof firstname);
+console.log (profileCard);
+console.log(typeof firstName);
 console.log(typeof completedLectures);
 console.log(typeof isEnrolled); 

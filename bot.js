@@ -1,0 +1,35 @@
+console.log ("Hi there!")
+console.log ("I am excited to talk to you.")
+let bot;
+bot = "teacherBot";
+let botLocation = "the universe";
+console.log ("Allow me to introduce myself.");
+let botIntroduction = "My name is " + bot + ".";
+console.log(botIntroduction);
+let botLocationSentence = "I live in " + botLocation + ".";
+console.log(botLocationSentence);
+bot = "professorBot";
+// My nickname is professorBot.
+let nicknameIntroduction = "My nickname is " + bot + ".";
+console.log(nicknameIntroduction);
+bot = "awesomeTeacherBot";
+let newNicknameGreeting = "I love my nickname but I wish people would call me " + bot + ".";
+console.log(newNicknameGreeting);
+let favoriteSubject = "Computer Science";
+let favoriteSubjectSentence = "My favorite subject is " + favoriteSubject + ".";
+console.log(favoriteSubjectSentence);
+console.log ("Well, it was nice to talk to you. Have a nice day!");
+console.log("--- template literals ---");
+
+/* 
+განსხვავებული იქნება პირველი და მესამე ახალი ხაზი (სახელისა და მეტსახელის გაცნობა):
+1. "My name is awesomeTeacherBot." (ზემოთ იყო teacherBot)
+2. "My nickname is awesomeTeacherBot." (ზემოთ იყო professorBot)
+
+მიზეზი: კოდი სრულდება ზემოდან ქვემოთ. ფაილის ბოლოსთვის ცვლად bot-ს უკვე მინიჭებული აქვს თავისი ბოლო მნიშვნელობა ("awesomeTeacherBot") და ძველი მნიშვნელობები გადაწერილია, ამიტომ სამივე ადგილას ახალი მნიშვნელობა დაიბეჭდება.
+*/
+console.log(`My name is ${bot}.`);
+console.log(`I live in ${botLocation}.`);
+console.log(`My nickname is ${bot}.`);
+console.log(`I love my nickname but I wish people would call me ${bot}.`);
+console.log(`My favorite subject is ${favoriteSubject}.`);
